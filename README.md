@@ -10,5 +10,5 @@
   <br/>
 </p>
 <p align="center">
-System requirements: Android 4.1+ (API level 16+)
+System requirements: Android 7.0+
 </p>
